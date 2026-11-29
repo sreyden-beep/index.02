@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+.parent{
+    width: 100%;
+    display: grid;
+    gap:10px;
+    grid-template-columns: repeat(4,1fr);
+    grid-auto-rows: 120px;
+}
+.parent div{
+    background-color: aquamarine;
+}
+@media (max-width:1500px){
+    .parent{
+        grid-template-columns: repeat(4,1fr);
+    }
+
+}
+@media (max-width:1000px){
+    .parent{
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+@media (max-with:700px){
+    .parent{
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+@media (max-with:600px){
+    .parent{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media (max-with:400px){
+    .parent{
+        grid-template-columns: repeat(1,1fr);
+    }
+}
+
+
+</style>
+<body>
+    <div class="parent">
+        <div><h1>1</h1></div>
+        <div><h1>2</h1></div>
+        <div><h1>3</h1></div>
+        <div><h1>4</h1></div>
+        <div><h1>5</h1></div>
+        <div><h1>6</h1></div>
+        <div><h1>7</h1></div>
+        <div><h1>8</h1></div>
+        
+    </div>
+    
+</body>
+</html>

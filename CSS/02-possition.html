@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .parent :first-child{ 
+        color: blue;
+    }
+    .parent :nth-child(3){
+        color: aquamarine;
+    }
+    .parent :last-child{
+        color:brown
+    }
+    .input :checkbox{
+        width: 20px;
+        height: 20px;
+    }
+    h1::before{
+        content:"❤️"
+    }
+    h1::after{
+        content:"🫠"
+    }
+    h1::first-letter{
+        color:burlywood
+    } /*ដាក់ព័ណអក្សរនៅខាងមុខគេ*/
+    .text{
+        width: 300px;
+    }
+    .text::first-line{
+        background-color: coral;
+    }
+    p::selection{
+        background-color: burlywood;
+        color:black
+    }
+    input::placeholder{
+        color:rgb(0, 191, 255);
+        font-size: 15px;
+        
+    }
+    .box{
+        width: 400px;
+        height: 300px;
+        background-color:bisque;
+        transition: all 0.5s /*ease-in-out 1s*/;
+    }
+    .box:hover{
+        background-color:cadetblue;
+    }
+</style>
+<body>
+    <div class="parent">
+        <div>This is Child1</div>
+        <div>This is Child2</div>
+        <div>This is Child3</div>
+        <div>This is Child4</div>
+        <div>This is Child5</div>
+    </div> 
+
+    <input type="checkbox">
+    <button disabled>Chick Me</button>
+    <h1>Day 1 ago</h1>
+    <div class="text">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. 
+        Ducimus accusamus eveniet, nemo ratione dolorem dolore corporis odio earum ipsa vero!
+    </div>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+        Repellendus dolores alias fugiat minima dolorum quis accusamus, accusantium atque aut? Totam!</p>
+    <input type="text" placeholder="Enter name"> <br>
+    <div class="box"></div>
+    
+    
+</body>
+</html>

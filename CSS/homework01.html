@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog and Product Cards</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    padding: 20px;
+}
+
+/* BLOG SECTION */
+.blog-container {
+    max-width: 850px;
+    margin: 0 auto 25px;
+    border: 1px solid #999;
+    padding: 12px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.blog-card {
+    background: #f1f1f1;
+    padding: 10px;
+}
+
+.blog-card img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+}
+
+.blog-card h3 {
+    font-size: 12px;
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+.category {
+    color: #66a99b;
+    font-size: 9px;
+    margin-bottom: 7px;
+}
+
+.date {
+    color: #777;
+    font-size: 9px;
+}
+
+/* PRODUCT SECTION */
+.product-container {
+    max-width: 850px;
+    margin: auto;
+    border: 1px solid #999;
+    padding: 12px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.product-card {
+    position: relative;
+    padding: 8px;
+}
+
+.product-image {
+    width: 100%;
+    height: 170px;
+    background: #f4f4f4;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-image img {
+    width: 95%;
+    height: 95%;
+    object-fit: contain;
+}
+
+.heart {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    background: white;
+    border: none;
+    border-radius: 50%;
+    padding: 4px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.product-info {
+    margin-top: 10px;
+}
+
+.product-title {
+    font-size: 11px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.price {
+    white-space: nowrap;
+}
+
+.description {
+    color: #888;
+    font-size: 9px;
+    margin: 7px 0;
+}
+
+.rating {
+    color: green;
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+.rating span {
+    color: #777;
+    font-size: 9px;
+}
+
+.cart-btn {
+    background: white;
+    border: 1px solid #999;
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-size: 9px;
+    cursor: pointer;
+}
+
+.cart-btn:hover {
+    background: #222;
+    color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 650px) {
+    .blog-container,
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 400px) {
+    .blog-container,
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- BLOG SECTION -->
+<div class="blog-container">
+
+    <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=400" alt="Web Design Book">
+        <h3>Free eBook: The Best Web Designs of 2015–2016</h3>
+        <p class="category">Web Design</p>
+        <p class="date">09 September</p>
+    </div>
+
+    <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400" alt="Web Design Tools">
+        <h3>On The Future of Web Design Tools</h3>
+        <p class="category">Resources & Tools</p>
+        <p class="date">08 September</p>
+    </div>
+
+    <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=400" alt="Typography">
+        <h3>Improving UI Design Through Better Typography</h3>
+        <p class="category">Web Design</p>
+        <p class="date">05 September</p>
+    </div>
+
+    <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=400" alt="Website Design">
+        <h3>Vote now for August's Site of the Month!</h3>
+        <p class="category">Web Design</p>
+        <p class="date">03 September</p>
+    </div>
+
+</div>
+
+
+<!-- PRODUCT SECTION -->
+<div class="product-container">
+
+    <div class="product-card">
+        <div class="product-image">
+            <img src="https://i.pinimg.com/736x/b9/09/d2/b909d2d796f10b3fc7f120acad0e2fb1.jpg" alt="Headphones">
+        </div>
+        <button class="heart">♡</button>
+        <div class="product-info">
+            <div class="product-title">
+                <span>Wireless Over-Ear Headphones</span>
+                <span class="price">$59.00</span>
+            </div>
+            <p class="description">Organic cotton, high-fidelity audio</p>
+            <p class="rating">★★★★★ <span>(120)</span></p>
+            <button class="cart-btn">Add To Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <div class="product-image">
+            <img src="https://i.pinimg.com/736x/b9/09/d2/b909d2d796f10b3fc7f120acad0e2fb1.jpg" alt="Headphones">
+        </div>
+        <button class="heart">♡</button>
+        <div class="product-info">
+            <div class="product-title">
+                <span>Wireless Over-Ear Headphones</span>
+                <span class="price">$59.00</span>
+            </div>
+            <p class="description">Organic cotton, high-fidelity audio</p>
+            <p class="rating">★★★★★ <span>(120)</span></p>
+            <button class="cart-btn">Add To Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <div class="product-image">
+            <img src="https://i.pinimg.com/736x/b9/09/d2/b909d2d796f10b3fc7f120acad0e2fb1.jpg" alt="Headphones">
+        </div>
+        <button class="heart">♡</button>
+        <div class="product-info">
+            <div class="product-title">
+                <span>Wireless Over-Ear Headphones</span>
+                <span class="price">$59.00</span>
+            </div>
+            <p class="description">Organic cotton, high-fidelity audio</p>
+            <p class="rating">★★★★★ <span>(120)</span></p>
+            <button class="cart-btn">Add To Cart</button>
+        </div>
+    </div>
+
+    <div class="product-card">
+        <div class="product-image">
+            <img src="https://i.pinimg.com/736x/b9/09/d2/b909d2d796f10b3fc7f120acad0e2fb1.jpg" alt="Headphones">
+        </div>
+        <button class="heart">♡</button>
+        <div class="product-info">
+            <div class="product-title">
+                <span>Wireless Over-Ear Headphones</span>
+                <span class="price">$59.00</span>
+            </div>
+            <p class="description">Organic cotton, high-fidelity audio</p>
+            <p class="rating">★★★★★ <span>(120)</span></p>
+            <button class="cart-btn">Add To Cart</button>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
